@@ -1,0 +1,43 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Data files & local databases (keep repo lightweight)
+data/
+*.parquet
+*.csv
+!**/seeds/*.csv
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite3
+
+# dbt artifacts
+**/target/
+**/dbt_packages/
+**/logs/
+
+# Docker local volumes
+pgdata/
+minio_data/
+qdrant_storage/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
